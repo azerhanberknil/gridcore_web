@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GRID_CORE // NEXUS NEWS</title>
+    <link href="https://fonts.googleapis.com/css2?family=Syncopate:wght@400;700&family=JetBrains+Mono:wght@300;500&family=Manrope:wght@400;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Canlı Haber Bandı -->
+    <div class="ticker-wrap">
+        <div class="ticker">
+            <span class="ticker-item">[ LIVE ] BTC: $104,230 (+2.4%)</span>
+            <span class="ticker-item">[ ALERT ] NASA Voyager 1 confirms new interstellar anomaly...</span>
+            <span class="ticker-item">[ TECH ] Neural Perspective launches V5 Alpha...</span>
+            <span class="ticker-item">[ GLOBAL ] Arctic connectivity hits 10Gbps...</span>
+        </div>
+    </div>
+
+    <!-- Header & Nav -->
+    <header class="main-header">
+        <div class="header-top">
+            <div class="logo">GRID<span>CORE</span></div>
+            <div class="system-stats">
+                <span>LATENCY: 14ms</span>
+                <span>NODES: ACTIVE</span>
+            </div>
+        </div>
+        <nav class="sub-nav">
+            <div class="filters">
+                <button class="filter-btn active" onclick="filterNews('all')">HEPSİ</button>
+                <button class="filter-btn" onclick="filterNews('tech')">TEKNOLOJİ</button>
+                <button class="filter-btn" onclick="filterNews('cyber')">SİBER GÜVENLİK</button>
+                <button class="filter-btn" onclick="filterNews('space')">UZAY</button>
+            </div>
+            <div class="search-box">
+                <input type="text" placeholder="ARŞİVDE ARA...">
+            </div>
+        </nav>
+    </header>
+
+    <main class="news-grid">
+        <!-- Manşet (Hero Post) -->
+        <article class="post hero-post tech" onclick="openPost()">
+            <div class="post-overlay"></div>
+            <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&q=80&w=1200" alt="Tech">
+            <div class="post-content">
+                <span class="badge">FLAŞ HABER</span>
+                <h2>Kuantum İşlemcilerde 1 Milyon Qubit Sınırı Aşıldı</h2>
+                <p>İşlem gücü artık insan beyninin teorik kapasitesini simüle edebilecek düzeye ulaştı.</p>
+                <div class="post-meta">
+                    <span>12.05.2026</span>
+                    <span>342 Paylaşım</span>
+                </div>
+            </div>
+        </article>
+
+        <!-- Yan Sütun: Popüler -->
+        <aside class="trending-sidebar">
+            <h3>TREND ANALİZİ</h3>
+            <div class="trend-item">
+                <span class="rank">01</span>
+                <p>AI Sanatçılar Telif Hakları İçin Grevde</p>
+            </div>
+            <div class="trend-item">
+                <span class="rank">02</span>
+                <p>Mars 1 Üssünde İlk Su Hasadı Yapıldı</p>
+            </div>
+            <div class="trend-item">
+                <span class="rank">03</span>
+                <p>Linux 7.4 Çekirdeği Yayınlandı</p>
+            </div>
+            <div class="ad-space">
+                [ AD_SPACE: NEURAL_RECRUITMENT ]
+            </div>
+        </aside>
+
+        <!-- Küçük Haberler Grid -->
+        <article class="post space" data-id="1">
+            <div class="post-img-sm">
+                <img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&q=80&w=600" alt="Space">
+            </div>
+            <div class="post-body-sm">
+                <span class="tag">#UZAY</span>
+                <h4>Artemis II Geri Dönüş Rotasında</h4>
+                <p>Mürettebatın 10 Nisan'da Pasifik'e inmesi bekleniyor.</p>
+            </div>
+        </article>
+
+        <article class="post cyber" data-id="2">
+            <div class="post-img-sm">
+                <img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&q=80&w=600" alt="Cyber">
+            </div>
+            <div class="post-body-sm">
+                <span class="tag">#SİBER</span>
+                <h4>Global Banka Ağına Sızma Girişimi</h4>
+                <p>Savunma sistemleri saldırıyı 4 saniyede bloke etti.</p>
+            </div>
+        </article>
+
+        <article class="post tech" data-id="3">
+            <div class="post-img-sm">
+                <img src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&q=80&w=600" alt="AI">
+            </div>
+            <div class="post-body-sm">
+                <span class="tag">#AI</span>
+                <h4>Müzik Üretiminde Lyria 3 Devrimi</h4>
+                <p>30 saniyelik komutla tam orkestral düzenleme mümkün.</p>
+            </div>
+        </article>
+    </main>
+
+    <footer class="footer-main">
+        <div class="footer-grid">
+            <div class="f-col">
+                <h4>GRID_CORE</h4>
+                <p>Gerçek zamanlı veri akışı ve bağımsız teknoloji haberciliği.</p>
+            </div>
+            <div class="f-col">
+                <h4>YASAL</h4>
+                <a href="privacy.html">Gizlilik Politikası</a>
+                <a href="#">Kullanım Şartları</a>
+            </div>
+            <div class="f-col newsletter">
+                <h4>SİNYALE KATIL</h4>
+                <input type="email" placeholder="E-POSTA">
+                <button>ABONE OL</button>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

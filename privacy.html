@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GİZLİLİK_PROTOKOLÜ // GRID_CORE</title>
+    <link href="https://fonts.googleapis.com/css2?family=Syncopate:wght@400;700&family=JetBrains+Mono:wght@300;500&family=Manrope:wght@400;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Üst Haber Bandı (Gizlilik Temalı) -->
+    <div class="ticker-wrap" style="background: #111; border-bottom: 1px solid var(--accent-red);">
+        <div class="ticker">
+            <span class="ticker-item">[ SECURITY ] End-to-end encryption active...</span>
+            <span class="ticker-item">[ PRIVACY ] No third-party data sharing protocol enabled...</span>
+            <span class="ticker-item">[ LEGAL ] GDPR & KVKK Compliance verified...</span>
+        </div>
+    </div>
+
+    <header class="main-header">
+        <div class="header-top">
+            <div class="logo">GRID<span>CORE</span></div>
+            <div class="system-stats">
+                <span>STATUS: SECURE</span>
+                <span>ENCRYPTION: AES-256</span>
+            </div>
+        </div>
+        <nav class="sub-nav">
+            <div class="filters">
+                <a href="index.html" style="text-decoration: none;">
+                    <button class="filter-btn active">← ANA_SİSTEME_DÖN</button>
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="news-grid" style="grid-template-columns: 1fr;">
+        <!-- Ana Gizlilik Kartı -->
+        <article class="post" style="grid-column: span 1; cursor: default; padding: 60px;">
+            <div class="post-body-sm" style="max-width: 800px; margin: 0 auto;">
+                <span class="badge" style="margin-bottom: 20px;">GİZLİLİK PROTOKOLÜ v2.0</span>
+                <h1 style="font-family: 'Syncopate'; font-size: 2.5rem; margin-bottom: 30px; color: var(--accent-red);">VERİ GÜVENLİĞİ VE ŞEFFAFLIK</h1>
+                
+                <p style="font-size: 1.1rem; line-height: 1.8; color: var(--text-primary); margin-bottom: 40px;">
+                    GRID_CORE platformu, kullanıcı gizliliğini en yüksek öncelik olarak belirlemiştir. 12 Mayıs 2026 itibariyle yürürlükte olan bu protokol, dijital ayak izinizin nasıl işlendiğini açıklar.
+                </p>
+
+                <div style="border-left: 3px solid var(--accent-red); padding-left: 30px; margin-bottom: 50px;">
+                    <h3 style="color: var(--accent-red); margin-bottom: 15px;">01. VERİ TOPLAMA MANTIĞI</h3>
+                    <p style="color: var(--text-dim); font-size: 0.9rem;">
+                        Sistemimiz, sadece "Sinyal Kalitesini" artırmak adına anonim teknik veriler toplar. Kimliğinizi doğrudan belirleyecek hiçbir veri (isim, kesin konum vb.) izniniz olmadan sunucularımıza aktarılmaz.
+                    </p>
+                </div>
+
+                <div style="border-left: 3px solid var(--accent-red); padding-left: 30px; margin-bottom: 50px;">
+                    <h3 style="color: var(--accent-red); margin-bottom: 15px;">02. ÇEREZ POLİTİKASI (COOKIES)</h3>
+                    <p style="color: var(--text-dim); font-size: 0.9rem;">
+                        Tercih ettiğiniz filtrelerin (Teknoloji, Uzay vb.) hatırlanması ve sistem hızının optimize edilmesi için minimal çerezler kullanılır. Bu çerezler reklam amaçlı takibe izin vermez.
+                    </p>
+                </div>
+
+                <div style="border-left: 3px solid var(--accent-red); padding-left: 30px; margin-bottom: 50px;">
+                    <h3 style="color: var(--accent-red); margin-bottom: 15px;">03. KULLANICI HAKLARI</h3>
+                    <p style="color: var(--text-dim); font-size: 0.9rem;">
+                        Verilerinizin tamamen silinmesini talep etme hakkınız saklıdır. GRID_CORE, merkeziyetsiz veri saklama prensiplerini benimser.
+                    </p>
+                </div>
+                
+                <div class="ad-space" style="height: auto; padding: 20px; font-family: 'JetBrains Mono'; color: var(--accent-red);">
+                    [ GÜVENLİK ANAHTARI: B77-X99-NEXUS ]
+                </div>
+            </div>
+        </article>
+    </main>
+
+    <footer class="footer-main">
+        <div class="footer-grid">
+            <div class="f-col">
+                <h4>GRID_CORE</h4>
+                <p>Verileriniz, dijital egemenliğinizdir.</p>
+            </div>
+            <div class="f-col">
+                <h4>NAVİGASYON</h4>
+                <a href="index.html">Ana Sayfa</a>
+                <a href="#">Hakkımızda</a>
+            </div>
+            <div class="f-col newsletter">
+                <h4>SİSTEME DAHİL OL</h4>
+                <p style="font-size: 0.8rem; color: var(--text-dim); margin-bottom: 10px;">En son siber gelişmeleri kaçırmayın.</p>
+                <input type="email" placeholder="E-POSTA">
+                <button>AKTİVE ET</button>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
